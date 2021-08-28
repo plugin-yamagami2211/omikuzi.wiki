@@ -1,5 +1,5 @@
 # Config
-Config周りに関する解説を。最新のConfigは[ここ]](https://github.com/plugin-yamagami2211/omikuzi/blob/master/src/main/resources/config.yml)を見てね。  
+Config周りに関する解説を。最新のConfigは[ここ](https://github.com/plugin-yamagami2211/omikuzi/blob/master/src/main/resources/config.yml)を見てね。  
 Configの内容は変更される可能性があります。可能な限り最新の解説に更新するようにしますが、更新し忘れとかあるかもしれません。
 
 ## v1.0
